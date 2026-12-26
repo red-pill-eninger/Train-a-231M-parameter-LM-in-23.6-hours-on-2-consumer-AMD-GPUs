@@ -11,7 +11,7 @@ architecture, and every evaluation number behind the results.
 
 | | |
 |---|---|
-| **Model on Hugging Face** | [REPLACE_ME/d1024_L16_muon](https://huggingface.co/REPLACE_ME/d1024_L16_muon) (461 MB, bf16, MIT) |
+| **Model on Hugging Face** | [red-pill-eninger/Loki-231M](https://huggingface.co/red-pill-eninger/Loki-231M) (461 MB, bf16, MIT) |
 | model | 230,727,680 params, decoder-only, 16 layers, d_model 1024, 16 heads / 4 KV (GQA), head_dim 64, SwiGLU 2816, RoPE, RMSNorm, tied embeddings, ctx 1024, vocab 49,159 |
 | run | 4,600,102,912 tokens (20:1, Chinchilla-optimal for the compute), 85,118 s wall (23.64 h), **47.3 GPU-h** on 2x Radeon RX 9070 XT 16 GB (ROCm, gfx1201) |
 | speed | **55,922 tok/s wall**, **41.96% MFU steady** (40.55% wall), 5.66 GB peak VRAM per rank, 184 evals, 0 nan / 0 NCCL error / 0 traceback |
