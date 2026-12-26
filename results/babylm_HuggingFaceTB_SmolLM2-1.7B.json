@@ -1,0 +1,581 @@
+{
+ "ckpt": "HuggingFaceTB/SmolLM2-1.7B",
+ "hf": "HuggingFaceTB/SmolLM2-1.7B",
+ "gate_val_nats": null,
+ "results": {
+  "ewok": {
+   "n": 4382,
+   "acc": 0.6654495664080329,
+   "filtered": false,
+   "by_domain": {
+    "agent-properties": {
+     "n": 1130,
+     "acc": 0.6535398230088496
+    },
+    "material-dynamics": {
+     "n": 780,
+     "acc": 0.7
+    },
+    "material-properties": {
+     "n": 124,
+     "acc": 0.6290322580645161
+    },
+    "physical-dynamics": {
+     "n": 75,
+     "acc": 0.6666666666666666
+    },
+    "physical-interactions": {
+     "n": 280,
+     "acc": 0.5928571428571429
+    },
+    "physical-relations": {
+     "n": 420,
+     "acc": 0.5904761904761905
+    },
+    "quantitative-properties": {
+     "n": 195,
+     "acc": 0.6974358974358974
+    },
+    "social-interactions": {
+     "n": 165,
+     "acc": 0.8151515151515152
+    },
+    "social-properties": {
+     "n": 183,
+     "acc": 0.8060109289617486
+    },
+    "social-relations": {
+     "n": 785,
+     "acc": 0.6808917197452229
+    },
+    "spatial-relations": {
+     "n": 245,
+     "acc": 0.5591836734693878
+    }
+   },
+   "domain_macro": 0.6719314378033762,
+   "pref_target1_overall": 0.7450935645823825
+  },
+  "ewok_filtered": {
+   "n": 3852,
+   "acc": 0.6614745586708204,
+   "filtered": true,
+   "by_domain": {
+    "agent-properties": {
+     "n": 1115,
+     "acc": 0.6551569506726458
+    },
+    "material-dynamics": {
+     "n": 435,
+     "acc": 0.6977011494252874
+    },
+    "material-properties": {
+     "n": 80,
+     "acc": 0.63125
+    },
+    "physical-dynamics": {
+     "n": 60,
+     "acc": 0.6583333333333333
+    },
+    "physical-interactions": {
+     "n": 278,
+     "acc": 0.5935251798561151
+    },
+    "physical-relations": {
+     "n": 414,
+     "acc": 0.5917874396135265
+    },
+    "quantitative-properties": {
+     "n": 160,
+     "acc": 0.696875
+    },
+    "social-interactions": {
+     "n": 139,
+     "acc": 0.8489208633093526
+    },
+    "social-properties": {
+     "n": 157,
+     "acc": 0.7802547770700637
+    },
+    "social-relations": {
+     "n": 774,
+     "acc": 0.6828165374677002
+    },
+    "spatial-relations": {
+     "n": 240,
+     "acc": 0.55625
+    }
+   },
+   "domain_macro": 0.672079202795275,
+   "pref_target1_overall": 0.7409138110072689
+  },
+  "blimp": {
+   "n_subtasks": 67,
+   "n_pairs": 67000,
+   "macro_acc": 0.8047164179104477,
+   "micro_acc": 0.8047164179104478,
+   "min_acc": 0.312,
+   "max_acc": 1.0,
+   "subtasks": {
+    "adjunct_island": {
+     "n": 1000,
+     "acc": 0.859,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "anaphor_gender_agreement": {
+     "n": 1000,
+     "acc": 0.993,
+     "field": "morphology",
+     "linguistics_term": "anaphor_agreement"
+    },
+    "anaphor_number_agreement": {
+     "n": 1000,
+     "acc": 0.993,
+     "field": "morphology",
+     "linguistics_term": "anaphor_agreement"
+    },
+    "animate_subject_passive": {
+     "n": 1000,
+     "acc": 0.781,
+     "field": "syntax",
+     "linguistics_term": "s-selection"
+    },
+    "animate_subject_trans": {
+     "n": 1000,
+     "acc": 0.817,
+     "field": "syntax",
+     "linguistics_term": "s-selection"
+    },
+    "causative": {
+     "n": 1000,
+     "acc": 0.752,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "complex_NP_island": {
+     "n": 1000,
+     "acc": 0.52,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "coordinate_structure_constraint_complex_left_branch": {
+     "n": 1000,
+     "acc": 0.541,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "coordinate_structure_constraint_object_extraction": {
+     "n": 1000,
+     "acc": 0.812,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "determiner_noun_agreement_1": {
+     "n": 1000,
+     "acc": 0.995,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_2": {
+     "n": 1000,
+     "acc": 0.979,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_irregular_1": {
+     "n": 1000,
+     "acc": 0.961,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_irregular_2": {
+     "n": 1000,
+     "acc": 0.948,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_with_adj_2": {
+     "n": 1000,
+     "acc": 0.947,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_with_adj_irregular_1": {
+     "n": 1000,
+     "acc": 0.933,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_with_adj_irregular_2": {
+     "n": 1000,
+     "acc": 0.937,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "determiner_noun_agreement_with_adjective_1": {
+     "n": 1000,
+     "acc": 0.969,
+     "field": "morphology",
+     "linguistics_term": "determiner_noun_agreement"
+    },
+    "distractor_agreement_relational_noun": {
+     "n": 1000,
+     "acc": 0.837,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "distractor_agreement_relative_clause": {
+     "n": 1000,
+     "acc": 0.651,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "drop_argument": {
+     "n": 1000,
+     "acc": 0.801,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "ellipsis_n_bar_1": {
+     "n": 1000,
+     "acc": 0.816,
+     "field": "syntax",
+     "linguistics_term": "ellipsis"
+    },
+    "ellipsis_n_bar_2": {
+     "n": 1000,
+     "acc": 0.906,
+     "field": "syntax",
+     "linguistics_term": "ellipsis"
+    },
+    "existential_there_object_raising": {
+     "n": 1000,
+     "acc": 0.861,
+     "field": "syntax_semantics",
+     "linguistics_term": "control_raising"
+    },
+    "existential_there_quantifiers_1": {
+     "n": 1000,
+     "acc": 0.984,
+     "field": "semantics",
+     "linguistics_term": "quantifiers"
+    },
+    "existential_there_quantifiers_2": {
+     "n": 1000,
+     "acc": 0.352,
+     "field": "semantics",
+     "linguistics_term": "quantifiers"
+    },
+    "existential_there_subject_raising": {
+     "n": 1000,
+     "acc": 0.919,
+     "field": "syntax_semantics",
+     "linguistics_term": "control_raising"
+    },
+    "expletive_it_object_raising": {
+     "n": 1000,
+     "acc": 0.799,
+     "field": "syntax_semantics",
+     "linguistics_term": "control_raising"
+    },
+    "inchoative": {
+     "n": 1000,
+     "acc": 0.696,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "intransitive": {
+     "n": 1000,
+     "acc": 0.845,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "irregular_past_participle_adjectives": {
+     "n": 1000,
+     "acc": 0.959,
+     "field": "morphology",
+     "linguistics_term": "irregular_forms"
+    },
+    "irregular_past_participle_verbs": {
+     "n": 1000,
+     "acc": 0.865,
+     "field": "morphology",
+     "linguistics_term": "irregular_forms"
+    },
+    "irregular_plural_subject_verb_agreement_1": {
+     "n": 1000,
+     "acc": 0.931,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "irregular_plural_subject_verb_agreement_2": {
+     "n": 1000,
+     "acc": 0.935,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "left_branch_island_echo_question": {
+     "n": 1000,
+     "acc": 0.488,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "left_branch_island_simple_question": {
+     "n": 1000,
+     "acc": 0.621,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "matrix_question_npi_licensor_present": {
+     "n": 1000,
+     "acc": 0.641,
+     "field": "semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "npi_present_1": {
+     "n": 1000,
+     "acc": 0.626,
+     "field": "semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "npi_present_2": {
+     "n": 1000,
+     "acc": 0.654,
+     "field": "semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "only_npi_licensor_present": {
+     "n": 1000,
+     "acc": 0.893,
+     "field": "semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "only_npi_scope": {
+     "n": 1000,
+     "acc": 0.655,
+     "field": "syntax_semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "passive_1": {
+     "n": 1000,
+     "acc": 0.903,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "passive_2": {
+     "n": 1000,
+     "acc": 0.908,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "principle_A_c_command": {
+     "n": 1000,
+     "acc": 0.697,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_case_1": {
+     "n": 1000,
+     "acc": 1.0,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_case_2": {
+     "n": 1000,
+     "acc": 0.95,
+     "field": "syntax/semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_domain_1": {
+     "n": 1000,
+     "acc": 0.996,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_domain_2": {
+     "n": 1000,
+     "acc": 0.771,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_domain_3": {
+     "n": 1000,
+     "acc": 0.617,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "principle_A_reconstruction": {
+     "n": 1000,
+     "acc": 0.444,
+     "field": "syntax_semantics",
+     "linguistics_term": "binding"
+    },
+    "regular_plural_subject_verb_agreement_1": {
+     "n": 1000,
+     "acc": 0.961,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "regular_plural_subject_verb_agreement_2": {
+     "n": 1000,
+     "acc": 0.916,
+     "field": "morphology",
+     "linguistics_term": "subject_verb_agreement"
+    },
+    "sentential_negation_npi_licensor_present": {
+     "n": 1000,
+     "acc": 0.991,
+     "field": "semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "sentential_negation_npi_scope": {
+     "n": 1000,
+     "acc": 0.742,
+     "field": "syntax_semantics",
+     "linguistics_term": "npi_licensing"
+    },
+    "sentential_subject_island": {
+     "n": 1000,
+     "acc": 0.365,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "superlative_quantifiers_1": {
+     "n": 1000,
+     "acc": 0.885,
+     "field": "semantics",
+     "linguistics_term": "quantifiers"
+    },
+    "superlative_quantifiers_2": {
+     "n": 1000,
+     "acc": 0.825,
+     "field": "semantics",
+     "linguistics_term": "quantifiers"
+    },
+    "tough_vs_raising_1": {
+     "n": 1000,
+     "acc": 0.708,
+     "field": "syntax_semantics",
+     "linguistics_term": "control_raising"
+    },
+    "tough_vs_raising_2": {
+     "n": 1000,
+     "acc": 0.876,
+     "field": "syntax_semantics",
+     "linguistics_term": "control_raising"
+    },
+    "transitive": {
+     "n": 1000,
+     "acc": 0.889,
+     "field": "syntax",
+     "linguistics_term": "argument_structure"
+    },
+    "wh_island": {
+     "n": 1000,
+     "acc": 0.704,
+     "field": "syntax",
+     "linguistics_term": "island_effects"
+    },
+    "wh_questions_object_gap": {
+     "n": 1000,
+     "acc": 0.831,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_questions_subject_gap": {
+     "n": 1000,
+     "acc": 0.925,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_questions_subject_gap_long_distance": {
+     "n": 1000,
+     "acc": 0.889,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_vs_that_no_gap": {
+     "n": 1000,
+     "acc": 0.954,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_vs_that_no_gap_long_distance": {
+     "n": 1000,
+     "acc": 0.951,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_vs_that_with_gap": {
+     "n": 1000,
+     "acc": 0.434,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    },
+    "wh_vs_that_with_gap_long_distance": {
+     "n": 1000,
+     "acc": 0.312,
+     "field": "syntax",
+     "linguistics_term": "filler_gap_dependency"
+    }
+   },
+   "by_field": {
+    "syntax": 0.7430769230769231,
+    "morphology": 0.9283333333333333,
+    "syntax_semantics": 0.7757692307692309,
+    "semantics": 0.7612222222222222,
+    "syntax/semantics": 0.95
+   },
+   "worst5": [
+    [
+     "wh_vs_that_with_gap_long_distance",
+     0.312
+    ],
+    [
+     "existential_there_quantifiers_2",
+     0.352
+    ],
+    [
+     "sentential_subject_island",
+     0.365
+    ],
+    [
+     "wh_vs_that_with_gap",
+     0.434
+    ],
+    [
+     "principle_A_reconstruction",
+     0.444
+    ]
+   ],
+   "best5": [
+    [
+     "anaphor_gender_agreement",
+     0.993
+    ],
+    [
+     "anaphor_number_agreement",
+     0.993
+    ],
+    [
+     "determiner_noun_agreement_1",
+     0.995
+    ],
+    [
+     "principle_A_domain_1",
+     0.996
+    ],
+    [
+     "principle_A_case_1",
+     1.0
+    ]
+   ]
+  },
+  "storycloze": {
+   "n": 1000,
+   "acc": 0.743,
+   "acc_len_norm": 0.796
+  }
+ }
+}

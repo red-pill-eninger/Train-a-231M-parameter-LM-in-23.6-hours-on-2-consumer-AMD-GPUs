@@ -1,0 +1,62 @@
+{
+ "text_bytes": 37426961,
+ "meta": {
+  "docs": 12284,
+  "prep_tokens": 8000000,
+  "bytes": 37426961,
+  "bytes_per_token_prep": 4.678370125,
+  "budget_tokens": 8000000,
+  "val_files": [
+   "FineFineWeb-sample/economics/economics_000077.jsonl",
+   "FineFineWeb-sample/sociology/sociology_000048.jsonl"
+  ]
+ },
+ "limit_bytes": null,
+ "rows": [
+  {
+   "model": "ckpt_final.pt",
+   "kind": "harness",
+   "bos": 49152,
+   "tokens": 7987200,
+   "bytes": 37426961,
+   "bytes_per_token": 4.685867513020833,
+   "nats": 3.211793186725714,
+   "ppl": 24.823559615711172,
+   "bpb": 0.9888538440266285
+  },
+  {
+   "model": "HuggingFaceTB/SmolLM2-135M",
+   "kind": "hf",
+   "bos": 0,
+   "tokens": 7987200,
+   "bytes": 37426961,
+   "bytes_per_token": 4.685867513020833,
+   "nats": 3.1667102532509044,
+   "ppl": 23.729292448469355,
+   "bpb": 0.9749736128053866
+  },
+  {
+   "model": "gpt2",
+   "kind": "hf",
+   "bos": 50256,
+   "tokens": 7787520,
+   "bytes": 37426961,
+   "bytes_per_token": 4.80601796207265,
+   "nats": 3.5917404198003866,
+   "ppl": 36.29719333913278,
+   "bpb": 1.078187000693555
+  },
+  {
+   "model": "LiquidAI/LFM2.5-350M-Base",
+   "kind": "hf",
+   "bos": 1,
+   "tokens": 7773184,
+   "bytes": 37426961,
+   "bytes_per_token": 4.8148816495274005,
+   "nats": 3.2271051688904726,
+   "ppl": 25.20658245374869,
+   "bpb": 0.9669455995958705
+  }
+ ],
+ "note": "LiquidAI/LFM2.5-350M (instruct) scored nats 6.1208 bpb 1.8340 -> EXCLUDED: it is the instruction-tuned variant, not a base LM; use the -Base model (BPB 0.9669)."
+}

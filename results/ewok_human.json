@@ -1,0 +1,53 @@
+{
+ "n": 4544,
+ "human_acc": 0.9395906690140845,
+ "c1": 0.9419014084507042,
+ "c2": 0.9372799295774648,
+ "domain_macro": 0.9363443268248894,
+ "by_domain": {
+  "physical-relations": {
+   "n": 535,
+   "acc": 0.822429906542056
+  },
+  "physical-dynamics": {
+   "n": 75,
+   "acc": 0.8733333333333333
+  },
+  "physical-interactions": {
+   "n": 285,
+   "acc": 0.9192982456140351
+  },
+  "material-dynamics": {
+   "n": 780,
+   "acc": 0.9205128205128205
+  },
+  "material-properties": {
+   "n": 124,
+   "acc": 0.9274193548387096
+  },
+  "spatial-relations": {
+   "n": 245,
+   "acc": 0.9530612244897959
+  },
+  "agent-properties": {
+   "n": 1130,
+   "acc": 0.9654867256637168
+  },
+  "quantitative-properties": {
+   "n": 200,
+   "acc": 0.9675
+  },
+  "social-properties": {
+   "n": 185,
+   "acc": 0.981081081081081
+  },
+  "social-relations": {
+   "n": 810,
+   "acc": 0.9839506172839506
+  },
+  "social-interactions": {
+   "n": 175,
+   "acc": 0.9857142857142858
+  }
+ }
+}

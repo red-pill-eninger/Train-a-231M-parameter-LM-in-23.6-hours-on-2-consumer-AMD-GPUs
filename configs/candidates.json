@@ -1,0 +1,174 @@
+[
+ {
+  "name": "dense_baseline",
+  "config_path": "configs/dense_baseline.json",
+  "order": 0,
+  "is_baseline": true,
+  "config_hash": "68545eda22a8",
+  "params": 679563264,
+  "n_params": 679563264
+ },
+ {
+  "name": "d1024_L16",
+  "config_path": "configs/d1024_L16.json",
+  "order": 1,
+  "is_baseline": false,
+  "config_hash": "df3ff3d90a39",
+  "params": 230727680,
+  "n_params": 230727680
+ },
+ {
+  "name": "d2048_L18",
+  "config_path": "configs/d2048_L18.json",
+  "order": 2,
+  "is_baseline": false,
+  "config_hash": "8312cdb12024",
+  "params": 742481920,
+  "n_params": 742481920
+ },
+ {
+  "name": "d1536_L24_mha",
+  "config_path": "configs/d1536_L24_mha.json",
+  "order": 3,
+  "is_baseline": false,
+  "config_hash": "649c5e8abb6f",
+  "params": 755060736,
+  "n_params": 755060736
+ },
+ {
+  "name": "d1536_L24_dense",
+  "config_path": "configs/d1536_L24_dense.json",
+  "order": 4,
+  "is_baseline": false,
+  "config_hash": "e263cf14d036",
+  "params": 1038176256,
+  "n_params": 679563264
+ },
+ {
+  "name": "d1024_L32",
+  "config_path": "configs/d1024_L32.json",
+  "order": 5,
+  "is_baseline": false,
+  "config_hash": "5235e5482016",
+  "params": 411115520,
+  "n_params": 411115520
+ },
+ {
+  "name": "d1536_L24_kv4",
+  "config_path": "configs/d1536_L24_kv4.json",
+  "order": 6,
+  "is_baseline": false,
+  "config_hash": "b9a150454a16",
+  "params": 660688896,
+  "n_params": 660688896
+ },
+ {
+  "name": "d1536_L24_kv2",
+  "config_path": "configs/d1536_L24_kv2.json",
+  "order": 7,
+  "is_baseline": false,
+  "config_hash": "2c7da13c9a58",
+  "params": 651251712,
+  "n_params": 651251712
+ },
+ {
+  "name": "d1280_L28",
+  "config_path": "configs/d1280_L28.json",
+  "order": 8,
+  "is_baseline": false,
+  "config_hash": "71d4af5f4d98",
+  "params": 641024000,
+  "n_params": 641024000
+ },
+ {
+  "name": "d1536_L16",
+  "config_path": "configs/d1536_L16.json",
+  "order": 9,
+  "is_baseline": false,
+  "config_hash": "a0d1d8533b92",
+  "params": 478212096,
+  "n_params": 478212096
+ },
+ {
+  "name": "d1536_L24_swiglu_wide",
+  "config_path": "configs/d1536_L24_swiglu_wide.json",
+  "order": 10,
+  "is_baseline": false,
+  "config_hash": "9c618ebfb0f5",
+  "params": 849432576,
+  "n_params": 849432576
+ },
+ {
+  "name": "d1536_L24_swiglu_narrow",
+  "config_path": "configs/d1536_L24_swiglu_narrow.json",
+  "order": 11,
+  "is_baseline": false,
+  "config_hash": "89f0cffe922c",
+  "params": 509693952,
+  "n_params": 509693952
+ },
+ {
+  "name": "d1536_L32",
+  "config_path": "configs/d1536_L32.json",
+  "order": 12,
+  "is_baseline": false,
+  "config_hash": "da193e5d9bfb",
+  "params": 880914432,
+  "n_params": 880914432
+ },
+ {
+  "name": "d1536_L24_ctx2048",
+  "config_path": "configs/d1536_L24_ctx2048.json",
+  "order": 13,
+  "is_baseline": false,
+  "config_hash": "61a838414952",
+  "params": 679563264,
+  "n_params": 679563264
+ },
+ {
+  "name": "d1024_L16_ctx2048",
+  "config_path": "configs/d1024_L16_ctx2048.json",
+  "order": 14,
+  "is_baseline": false,
+  "config_hash": "186355ba39c0",
+  "params": 230727680,
+  "n_params": 230727680
+ },
+ {
+  "name": "d2048_L24",
+  "config_path": "configs/d2048_L24.json",
+  "order": 15,
+  "is_baseline": false,
+  "config_hash": "f37717cf6a7f",
+  "params": 1182908416,
+  "n_params": 1182908416
+ },
+ {
+  "name": "d1536_L24_dense_big",
+  "config_path": "configs/d1536_L24_dense_big.json",
+  "order": 16,
+  "is_baseline": false,
+  "config_hash": "de05bb0a794f",
+  "params": 1283543040,
+  "n_params": 1283543040
+ },
+ {
+  "name": "d1536_L24_ctx4096",
+  "config_path": "configs/d1536_L24_ctx4096.json",
+  "order": 17,
+  "is_baseline": false,
+  "config_hash": "38de9dd2be48",
+  "params": 679563264,
+  "n_params": 679563264
+ },
+ {
+  "name": "d1024_L16_muon",
+  "config_path": "configs/d1024_L16_muon.json",
+  "order": 99,
+  "is_baseline": false,
+  "config_hash": "df3ff3d90a39",
+  "params": 230727680,
+  "n_params": 230727680,
+  "note": "Muon trial (muon/PROMPT.md): same arch/hash as d1024_L16, optimizer=muon; GPU0 validation only"
+ }
+]

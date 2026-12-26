@@ -1,0 +1,60 @@
+{
+ "ckpt": "ckpts/ckpt_500M.pt",
+ "hf": null,
+ "gate_val_nats": 3.6013582348823547,
+ "results": {
+  "ewok": {
+   "n": 4382,
+   "acc": 0.5247603833865815,
+   "filtered": false,
+   "by_domain": {
+    "agent-properties": {
+     "n": 1130,
+     "acc": 0.5123893805309735
+    },
+    "material-dynamics": {
+     "n": 780,
+     "acc": 0.5397435897435897
+    },
+    "material-properties": {
+     "n": 124,
+     "acc": 0.5
+    },
+    "physical-dynamics": {
+     "n": 75,
+     "acc": 0.56
+    },
+    "physical-interactions": {
+     "n": 280,
+     "acc": 0.5160714285714286
+    },
+    "physical-relations": {
+     "n": 420,
+     "acc": 0.5142857142857142
+    },
+    "quantitative-properties": {
+     "n": 195,
+     "acc": 0.5538461538461539
+    },
+    "social-interactions": {
+     "n": 165,
+     "acc": 0.5787878787878787
+    },
+    "social-properties": {
+     "n": 183,
+     "acc": 0.5710382513661202
+    },
+    "social-relations": {
+     "n": 785,
+     "acc": 0.5095541401273885
+    },
+    "spatial-relations": {
+     "n": 245,
+     "acc": 0.5183673469387755
+    }
+   },
+   "domain_macro": 0.534007625836184,
+   "pref_target1_overall": 0.5965312642628936
+  }
+ }
+}

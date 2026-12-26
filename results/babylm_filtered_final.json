@@ -1,0 +1,88 @@
+{
+ "ckpt": "ckpts/ckpt_final.pt",
+ "gate_val_nats": 3.0278208255767822,
+ "results": {
+  "babylm": {
+   "blimp_filtered": {
+    "files": {
+     "anaphor_agreement": {
+      "n": 1956,
+      "acc": 0.9902862985685071
+     },
+     "argument_structure": {
+      "n": 8248,
+      "acc": 0.7927982541222115
+     },
+     "binding": {
+      "n": 6738,
+      "acc": 0.7420599584446423
+     },
+     "control_raising": {
+      "n": 4526,
+      "acc": 0.7770658418029165
+     },
+     "determiner_noun_agreement": {
+      "n": 7542,
+      "acc": 0.9451073985680191
+     },
+     "ellipsis": {
+      "n": 1732,
+      "acc": 0.8620092378752887
+     },
+     "filler_gap": {
+      "n": 6426,
+      "acc": 0.7418300653594772
+     },
+     "irregular_forms": {
+      "n": 1965,
+      "acc": 0.9236641221374046
+     },
+     "island_effects": {
+      "n": 2676,
+      "acc": 0.7395366218236173
+     },
+     "npi_licensing": {
+      "n": 6586,
+      "acc": 0.7450652900091103
+     },
+     "quantifiers": {
+      "n": 3882,
+      "acc": 0.7606903657908295
+     },
+     "subject_verb_agreement": {
+      "n": 5535,
+      "acc": 0.867750677506775
+     }
+    },
+    "macro_acc": 0.8239886776673999,
+    "n": 57812
+   },
+   "supplement_filtered": {
+    "files": {
+     "hypernym": {
+      "n": 860,
+      "acc": 0.48953488372093024
+     },
+     "qa_congruence_easy": {
+      "n": 64,
+      "acc": 0.703125
+     },
+     "qa_congruence_tricky": {
+      "n": 165,
+      "acc": 0.4666666666666667
+     },
+     "subject_aux_inversion": {
+      "n": 4099,
+      "acc": 0.9568187362771408
+     },
+     "turn_taking": {
+      "n": 280,
+      "acc": 0.6964285714285714
+     }
+    },
+    "macro_acc": 0.6625147716186618,
+    "n": 5468
+   }
+  }
+ }
+}

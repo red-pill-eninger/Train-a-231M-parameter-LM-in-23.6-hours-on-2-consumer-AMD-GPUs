@@ -1,0 +1,112 @@
+{
+ "ckpt": "ckpts/ckpt_final.pt",
+ "gate_val_nats": 3.0278208255767822,
+ "results": {
+  "ewok": {
+   "n": 4382,
+   "acc": 0.5308078502966682,
+   "filtered": false,
+   "by_domain": {
+    "agent-properties": {
+     "n": 1130,
+     "acc": 0.5168141592920354
+    },
+    "material-dynamics": {
+     "n": 780,
+     "acc": 0.5576923076923077
+    },
+    "material-properties": {
+     "n": 124,
+     "acc": 0.5201612903225806
+    },
+    "physical-dynamics": {
+     "n": 75,
+     "acc": 0.62
+    },
+    "physical-interactions": {
+     "n": 280,
+     "acc": 0.5178571428571429
+    },
+    "physical-relations": {
+     "n": 420,
+     "acc": 0.5119047619047619
+    },
+    "quantitative-properties": {
+     "n": 195,
+     "acc": 0.5512820512820513
+    },
+    "social-interactions": {
+     "n": 165,
+     "acc": 0.6060606060606061
+    },
+    "social-properties": {
+     "n": 183,
+     "acc": 0.5573770491803278
+    },
+    "social-relations": {
+     "n": 785,
+     "acc": 0.5095541401273885
+    },
+    "spatial-relations": {
+     "n": 245,
+     "acc": 0.5163265306122449
+    }
+   },
+   "domain_macro": 0.5440936399392226,
+   "pref_target1_overall": 0.6382930168872661
+  },
+  "ewok_filtered": {
+   "n": 3852,
+   "acc": 0.5305036344755971,
+   "filtered": true,
+   "by_domain": {
+    "agent-properties": {
+     "n": 1115,
+     "acc": 0.5183856502242152
+    },
+    "material-dynamics": {
+     "n": 435,
+     "acc": 0.5620689655172414
+    },
+    "material-properties": {
+     "n": 80,
+     "acc": 0.5125
+    },
+    "physical-dynamics": {
+     "n": 60,
+     "acc": 0.6583333333333333
+    },
+    "physical-interactions": {
+     "n": 278,
+     "acc": 0.5179856115107914
+    },
+    "physical-relations": {
+     "n": 414,
+     "acc": 0.5157004830917874
+    },
+    "quantitative-properties": {
+     "n": 160,
+     "acc": 0.546875
+    },
+    "social-interactions": {
+     "n": 139,
+     "acc": 0.6330935251798561
+    },
+    "social-properties": {
+     "n": 157,
+     "acc": 0.554140127388535
+    },
+    "social-relations": {
+     "n": 774,
+     "acc": 0.5109819121447028
+    },
+    "spatial-relations": {
+     "n": 240,
+     "acc": 0.5208333333333334
+    }
+   },
+   "domain_macro": 0.5500816310657997,
+   "pref_target1_overall": 0.6339563862928349
+  }
+ }
+}

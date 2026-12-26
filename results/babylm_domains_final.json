@@ -1,0 +1,40 @@
+{
+ "ckpt": "ckpts/ckpt_final.pt",
+ "gate_val_nats": 3.0278208255767822,
+ "results": {
+  "bpb_by_domain": {
+   "web (our val, FineFineWeb)": {
+    "bytes": 4019545,
+    "tokens": 852992,
+    "bytes_per_token": 4.7070027519175595,
+    "nats": 3.198344054342318,
+    "ppl": 24.4919392777114,
+    "bpb": 0.9802915675748428
+   },
+   "wiki (WikiText-103 raw test)": {
+    "bytes": 1287656,
+    "tokens": 301056,
+    "bytes_per_token": 4.264495873461655,
+    "nats": 3.583332601858645,
+    "ppl": 35.993292507436344,
+    "bpb": 1.212254936563183
+   },
+   "books (PG-19 test)": {
+    "bytes": 4008471,
+    "tokens": 1050624,
+    "bytes_per_token": 3.8138937677565945,
+    "nats": 3.888097638507568,
+    "ppl": 48.81792878429472,
+    "bpb": 1.4707644006735088
+   },
+   "code (CodeSearchNet python)": {
+    "bytes": 4004127,
+    "tokens": 1031168,
+    "bytes_per_token": 3.8817396311688763,
+    "nats": 5.4299754727088,
+    "ppl": 228.14364960964974,
+    "bpb": 2.0181154407480864
+   }
+  }
+ }
+}
