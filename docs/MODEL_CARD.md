@@ -15,7 +15,7 @@ datasets:
 - m-a-p/FineFineWeb-sample
 ---
 
-# d1024_L16_muon-231M
+# Loki-231M
 
 A 231 million parameter base language model, trained **from scratch** as a solo project on two
 consumer AMD graphics cards (RX 9070 XT, 16 GB) with a hand-written PyTorch and Triton trainer.
@@ -23,7 +23,7 @@ It has 4.6 billion tokens of training. It continues text and does not chat, it k
 facts, and it writes bad code. It is small enough to run on a laptop, and the whole thing took
 47 GPU-hours.
 
-**The code and the full story:** [github.com/REPLACE_ME/d1024_L16_muon](https://github.com/REPLACE_ME/d1024_L16_muon):
+**The code and the full story:** [github.com/red-pill-eninger/Train-a-231M-parameter-LM-in-23.6-hours-on-2-consumer-AMD-GPUs](https://github.com/red-pill-eninger/Train-a-231M-parameter-LM-in-23.6-hours-on-2-consumer-AMD-GPUs):
 the trainer, the three Triton kernels, the Muon optimizer, the DDP setup, the throughput probe that
 picked the architecture out of 12 candidates, and every evaluation file behind the numbers below.
 
@@ -48,7 +48,7 @@ tokens. Only `<|bos|>` means anything here: the model was never trained on a cha
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-name = "REPLACE_ME/d1024_L16_muon"
+name = "red-pill-eninger/Loki-231M"
 tokenizer = AutoTokenizer.from_pretrained(name)
 model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.bfloat16).to("cuda")
 

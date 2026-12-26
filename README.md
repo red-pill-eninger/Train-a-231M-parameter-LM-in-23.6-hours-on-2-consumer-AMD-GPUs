@@ -175,17 +175,26 @@ torchrun --nproc_per_node 2 -m harness.train --config configs/run_4p6B_ddp2_reso
 
 # 4. evaluate
 python scripts/eval_ppl.py  --ckpt ckpts/ckpt_final.pt --json-out results/eval_ppl.json
-python scripts/bench.py     --ckpt ckpts/ckpt_final.pt --mmlu-n 0 --out results/bench_ours.json
+python scripts/bench.py     --hf hf_release --mmlu-n 0 --out results/bench_hf.json
 python scripts/eval_compare.py --harness ckpts/ckpt_final.pt --hf gpt2 --out results/head2head.json
-python scripts/eval_babylm.py --ckpt ckpts/ckpt_final.pt \
+python scripts/eval_babylm.py --hf hf_release \
     --tasks blimp,babylm,storycloze,ewok,ewok_filtered,aoa --domains
 python scripts/bench_table.py
 ```
 
 The production config is `configs/run_4p6B_ddp2_resolved.json` (max_tokens and
 schedule_tokens 4.6e9, Muon, global batch 131,072, eval every 25M tokens). Checkpoints are
-not here (~1.9 GB each, bf16 weights plus an fp32 master copy, kept in a private archive);
-`results/` holds every number in this file as JSON.
+not here; they live in a private archive. Sizes: `ckpt_final.pt` is 562 MB (bf16 state dict,
+131 tensors, 281,066,496 params, which includes a second copy of the tied embedding as a
+separate `lm_head`), `ckpt_latest.pt` is 2.81 GB because it also carries the fp32 master
+weights and the Muon momentum and is the only one that can resume, and the released
+`model.safetensors` is 461 MB (same bf16 weights, duplicate head dropped, RoPE permutation
+applied).
+
+`eval_ppl.py` and `eval_compare.py --harness` read `ckpt_final.pt`, so they need the
+checkpoint. `bench.py --hf` and `eval_babylm.py --hf` take the released safetensors directory
+instead: they prepend BOS 49152 from the tokenizer config, which is the trainer's own recipe,
+so a reader can rescore the released model without any file of ours.
 
 ## What is in this repository
 
